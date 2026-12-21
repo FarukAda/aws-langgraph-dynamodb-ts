@@ -173,7 +173,7 @@ jobs:
       #
       # No dependency cache: the release installs from the lockfile alone, not
       # from a cache another workflow run may have written.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
 
@@ -268,7 +268,7 @@ jobs:
       # No checkout: publishing a tarball needs nothing from the repository,
       # and nothing here runs `npm ci`, so no third-party package executes in
       # the job that can mint a registry credential.
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '24'
           registry-url: 'https://registry.npmjs.org'
